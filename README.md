@@ -1,28 +1,36 @@
 <!--
   Aniket Banerjee | GitHub profile README
-  Keep project status honest: work in progress is labelled accordingly.
+  Visuals are externally generated; no repository workflows required.
+  Keep project status honest and do not add a project showcase here.
 -->
 
 <div align="center">
 
-# Hey, I'm Aniket Banerjee 👋
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:09090B,35:312E81,70:4F46E5,100:06B6D4&text=ANIKET%20BANERJEE&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=Software%20Developer%20%7C%20Digital%20Product%20Builder&descAlignY=58&descSize=16&animation=fadeIn" alt="Animated Aniket Banerjee profile banner" />
 
-### Software Developer · Digital Product Builder · UI & Systems Enthusiast
-
-I build digital products across the web, desktop, Android, and the hardware layer.
-I care about the details users notice and the engineering they don't.
-
-[Portfolio](https://buildwithaniket.pages.dev/) · [GitHub](https://github.com/buildwithaiket) · [YouTube](https://youtube.com/@buildwithaiket) · [Email](mailto:contact_aniket.banerjee@proton.me)
+<a href="https://github.com/buildwithaiket">
+  <img src="https://komarev.com/ghpvc/?username=buildwithaiket&style=for-the-badge&color=4F46E5&label=PROFILE+VIEWS" alt="Profile views" />
+</a>
+<a href="https://youtube.com/@buildwithaiket">
+  <img src="https://img.shields.io/badge/YouTube-@buildwithaiket-FF0033?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+</a>
+<a href="mailto:contact_aniket.banerjee@proton.me">
+  <img src="https://img.shields.io/badge/Email-Contact-0891B2?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email" />
+</a>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=700&color=8B9CFB&center=true&vCenter=true&width=700&lines=Building+useful+things%2C+one+iteration+at+a+time.;From+pixel-perfect+interfaces+to+low-level+systems.;Curious+about+software%2C+hardware%2C+and+everything+between." alt="A rotating introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=700&color=8B9CFB&center=true&vCenter=true&width=750&lines=Building+useful+things%2C+one+iteration+at+a+time.;From+pixel-perfect+interfaces+to+low-level+systems.;Curious+about+software%2C+hardware%2C+and+everything+between." alt="Animated introduction" />
+
+<br/>
+
+[Portfolio](https://buildwithaniket.pages.dev/) · [GitHub](https://github.com/buildwithaiket) · [YouTube](https://youtube.com/@buildwithaiket) · [Email](mailto:contact_aniket.banerjee@proton.me)
 
 </div>
 
 ---
 
-## A little about me
+## 👨‍💻 About me
 
 I'm an India-based developer and Bachelor of Computer Applications student who enjoys working where thoughtful design meets practical engineering.
 
@@ -33,20 +41,71 @@ I don't want to be boxed into one framework or one platform. I want to build sof
 - 🎨 **Product mindset:** clean interfaces, useful interactions, responsive layouts, and coherent visual identity.
 - 🧩 **Engineering mindset:** modular architecture, performance, reliability, and maintainable code.
 - 🔧 **Wide curiosity:** web, desktop, Android, Linux, game technology, embedded systems, and infrastructure.
-- 🌱 **Always learning:** exploring new tools by building, testing, and learning.
+- 🌱 **Always learning:** exploring new tools by building, testing, and iterating.
 
-## What I work on
+## 🧭 What I work on
 
 | Area | What interests me |
 | --- | --- |
 | **Web & UI engineering** | Responsive websites, dashboards, landing pages, frontend architecture, and polished user experiences |
-| **Desktop applications** | Cross-platform apps, launchers, developer utilities, and system-facing tools |
+| **Desktop applications** | Cross-platform apps, developer utilities, and system-facing tools |
 | **Android & Linux** | Lightweight utilities, practical mobile experiences, and software that respects device limits |
 | **Backend & infrastructure** | APIs, databases, edge computing, integrations, automation, and deployment workflows |
 | **Embedded & IoT** | Microcontrollers, sensors, electronics, and hardware-software integration |
-| **Game technology** | Minecraft tooling, launchers, server utilities, and systems for game communities |
+| **Game technology** | Game tooling, launchers, server utilities, and systems for game communities |
 
-## How I approach building software
+## ⚙️ Technology toolbox
+
+These are technologies and tools I work with or explore. The exact stack depends on the problem, not the other way around.
+
+**Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=rust,js,ts,python,c,cpp,cs,java&perline=8" alt="Rust, JavaScript, TypeScript, Python, C, C++, C sharp and Java" />
+</p>
+
+**Frontend & application development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tauri,electron,dotnet&perline=7" alt="HTML, CSS, React, Next.js, Tauri, Electron and .NET" />
+</p>
+
+**Backend, cloud & tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cloudflare,firebase,sqlite,mysql,git,githubactions,linux&perline=7" alt="Cloudflare, Firebase, SQLite, MySQL, Git, GitHub Actions and Linux" />
+</p>
+
+**Hardware & maker ecosystem**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi&perline=2" alt="Arduino and Raspberry Pi" />
+  <br/>
+  ESP32 · ESP8266 · STM32 · Microcontrollers · Sensors · IoT
+</p>
+
+## 📊 GitHub at a glance
+
+<div align="center">
+
+<a href="https://github.com/buildwithaiket">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=buildwithaiket&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&bg_color=0D1117&title_color=8B9CFB&icon_color=06B6D4&text_color=C9D1D9" alt="GitHub statistics" />
+</a>
+<a href="https://github.com/buildwithaiket">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=buildwithaiket&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=8B9CFB&text_color=C9D1D9" alt="Most used languages" />
+</a>
+
+<br/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=buildwithaiket&theme=tokyonight&hide_border=true&background=0D1117&ring=8B9CFB&fire=06B6D4&currStreakLabel=8B9CFB" alt="GitHub contribution streak" />
+
+<br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=buildwithaiket&bg_color=0D1117&color=C9D1D9&line=8B9CFB&point=06B6D4&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+
+</div>
+
+## 🛠️ How I approach building software
 
 I enjoy taking an idea from its underlying problem through interface design, architecture, implementation, testing, and iteration. I value clear communication, practical trade-offs, thoughtful details, and software that remains understandable as it grows.
 
@@ -58,58 +117,13 @@ I'm especially interested in:
 - **Systems & infrastructure:** APIs, databases, deployment pipelines, edge platforms, and Linux environments.
 - **Hardware-software integration:** embedded programming, microcontrollers, sensors, and connected devices.
 
-## Technology toolbox
-
-These are technologies and tools I work with or explore. The exact stack depends on the problem, not the other way around.
-
-**Languages**
-
-<p>
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=222222" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" alt="C sharp" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-</p>
-
-**Frontend & application development**
-
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=222222" alt="Tauri" />
-  <img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white" alt="Electron" />
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
-</p>
-
-**Backend, cloud & tools**
-
-<p>
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=222222" alt="Firebase" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=222222" alt="Linux" />
-</p>
-
-**Hardware & maker ecosystem**
-
-Arduino · ESP32 · ESP8266 · Raspberry Pi · STM32 · Microcontrollers · Sensors · IoT
-
-## Beyond the editor
+## 🌐 Beyond the editor
 
 I enjoy exploring how software connects with the physical world, how interfaces influence the way people use products, and how small engineering decisions affect performance and reliability.
 
 I speak **English, Hindi, and Bengali**, and I'm always interested in thoughtful collaboration, useful open-source work, and conversations with people who enjoy building things.
 
-## Let's connect
+## 🤝 Let's connect
 
 Have an idea, a technical question, or a project worth building? Reach out.
 
@@ -125,5 +139,7 @@ Have an idea, a technical question, or a project worth building? Reach out.
 *Build with intent. Keep learning. Make the useful thing real.*
 
 <sub>Thanks for stopping by. ✨</sub>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:4F46E5,100:09090B&height=110&section=footer" alt="Animated gradient footer" />
 
 </div>
