@@ -1,63 +1,71 @@
-<!-- GitHub profile README | Aniket Banerjee
-     Keep this profile focused on skills, interests, and engineering approach.
-     Keep external links limited to GitHub and email.
+<!-- Aniket Banerjee | Anime × Cyberpunk developer profile
+     External visual widgets are intentional. No project showcase or external social links.
 -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:080B16,35:172554,70:4338CA,100:0891B2&text=ANIKET%20BANERJEE&fontColor=F8FAFC&fontSize=44&fontAlignY=38&desc=Software%20Developer%20%7C%20Digital%20Product%20Builder&descAlignY=59&descSize=16&animation=fadeIn" alt="Aniket Banerjee profile banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:050816,25:111827,55:312E81,80:7C3AED,100:06B6D4&text=ANIKET%20BANERJEE&fontColor=F8FAFC&fontSize=46&fontAlignY=42&desc=DEVELOPER%20%E2%80%A2%20ANIME%20ENTHUSIAST%20%E2%80%A2%20DIGITAL%20BUILDER&descAlignY=63&descSize=14&animation=twinkling" alt="Animated neon profile banner" />
 
-<p>
-  <a href="https://github.com/buildwithbanerjee">
-    <img src="https://komarev.com/ghpvc/?username=buildwithbanerjee&style=for-the-badge&color=4338CA&label=PROFILE+VIEWS" alt="Profile views" />
-  </a>
-  <a href="mailto:contact_aniket.banerjee@proton.me">
-    <img src="https://img.shields.io/badge/EMAIL-GET%20IN%20TOUCH-0891B2?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email contact" />
-  </a>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2600&pause=650&color=67E8F9&center=true&vCenter=true&width=850&lines=I+turn+ideas+into+interfaces+and+software.;Part+developer%2C+part+problem+solver%2C+full-time+anime+fan.;Building+things+that+feel+as+good+as+they+work.;はい%2C+コードを書いています%E3%80%82" alt="Animated developer tagline" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=800&color=93C5FD&center=true&vCenter=true&width=760&lines=Thoughtful+interfaces.+Practical+engineering.;Curious+about+software%2C+systems%2C+and+hardware.;Learning+by+building%2C+testing%2C+and+iterating." alt="Animated introduction" />
+<br/>
+
+<a href="https://github.com/buildwithbanerjee">
+  <img src="https://komarev.com/ghpvc/?username=buildwithbanerjee&style=for-the-badge&color=7C3AED&label=VISITORS" alt="Profile visitors" />
+</a>
+<a href="mailto:contact_aniket.banerjee@proton.me">
+  <img src="https://img.shields.io/badge/EMAIL-SEND%20A%20SIGNAL-06B6D4?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://github.com/buildwithbanerjee?tab=repositories">
+  <img src="https://img.shields.io/badge/GITHUB-EXPLORE-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories" />
+</a>
 
 </div>
 
 ---
 
-## About
+<div align="center">
 
-I'm an India-based software developer and Bachelor of Computer Applications student interested in building useful, well-crafted technology.
+### ✦ SYSTEM ONLINE · WELCOME TO MY CORNER OF THE INTERNET ✦
 
-My interests move across frontend engineering, application development, backend systems, Linux, cloud infrastructure, game technology, and embedded software. I enjoy understanding how the pieces fit together, from the interface someone touches to the systems working behind it.
+</div>
 
-I value practical solutions, thoughtful design, maintainable code, and performance that respects the devices people actually use.
+## 01 / About me
 
-## Areas of interest
+Hey, I'm **Aniket Banerjee**. I'm an India-based software developer and Bachelor of Computer Applications student who enjoys building useful technology and figuring out how things work under the hood.
+
+I move between frontend interfaces, desktop and mobile applications, backend systems, Linux, cloud infrastructure, game technology, and embedded software. I care about the complete experience: how something looks, how it behaves, how fast it runs, and whether it genuinely solves a problem.
+
+I like clean architecture, expressive interfaces, practical engineering, and experimenting with ideas that sit somewhere between software and hardware.
+
+## 02 / My interests
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong>🎨 Web & interface engineering</strong><br/>
-      Responsive interfaces, dashboards, component systems, accessibility, and visual consistency.
+      <h3>🎨 Interface engineering</h3>
+      Responsive websites, dashboards, interaction design, component systems, and visual identity.
     </td>
     <td width="50%" valign="top">
-      <strong>🖥️ Application development</strong><br/>
-      Desktop and mobile utilities, cross-platform software, and developer-focused tools.
+      <h3>🖥️ Application development</h3>
+      Desktop software, Android utilities, cross-platform apps, and developer tools.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>☁️ Backend & infrastructure</strong><br/>
-      APIs, databases, edge platforms, integrations, automation, and deployment workflows.
+      <h3>☁️ Systems & infrastructure</h3>
+      APIs, databases, edge computing, Linux, automation, and deployment workflows.
     </td>
     <td width="50%" valign="top">
-      <strong>⚙️ Systems & embedded</strong><br/>
-      Linux, performance-conscious software, microcontrollers, sensors, and IoT.
+      <h3>⚡ Embedded & IoT</h3>
+      Microcontrollers, sensors, electronics, connected devices, and hardware-software integration.
     </td>
   </tr>
 </table>
 
-## Technology
+## 03 / Tech arsenal
 
-*Tools and languages I work with or actively explore. The right stack depends on the problem.*
+*Technologies I work with or explore. The stack follows the problem, not hype.*
 
 **Languages**
 
@@ -77,61 +85,85 @@ I value practical solutions, thoughtful design, maintainable code, and performan
   <img src="https://skillicons.dev/icons?i=cloudflare,firebase,sqlite,mysql,git,githubactions,linux&perline=7" alt="Cloudflare, Firebase, SQLite, MySQL, Git, GitHub Actions, and Linux" />
 </p>
 
-**Hardware & IoT**
+**Hardware & maker stack**
 
 <p>
   <img src="https://skillicons.dev/icons?i=arduino,raspberrypi&perline=2" alt="Arduino and Raspberry Pi" />
   <br/>
-  ESP32 · ESP8266 · STM32 · Microcontrollers · Sensors
+  ESP32 · ESP8266 · STM32 · Sensors · Microcontrollers · IoT
 </p>
 
-## GitHub activity
+## 04 / GitHub telemetry
 
 <div align="center">
 
+<img width="96%" src="https://github-profile-trophy.vercel.app/?username=buildwithbanerjee&theme=discord&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub achievement trophies" />
+
+<br/>
+
 <a href="https://github.com/buildwithbanerjee">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=buildwithbanerjee&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&bg_color=0B1020&title_color=A5B4FC&icon_color=67E8F9&text_color=DCE4F2" alt="GitHub statistics" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=buildwithbanerjee&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&bg_color=080B18&title_color=C4B5FD&icon_color=67E8F9&text_color=E2E8F0" alt="GitHub statistics" />
 </a>
 <a href="https://github.com/buildwithbanerjee">
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=buildwithbanerjee&layout=compact&hide_border=true&theme=tokyonight&bg_color=0B1020&title_color=A5B4FC&text_color=DCE4F2" alt="Most used languages" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=buildwithbanerjee&layout=compact&hide_border=true&theme=tokyonight&bg_color=080B18&title_color=C4B5FD&text_color=E2E8F0" alt="Most used languages" />
 </a>
 
 <br/>
 
-<img width="88%" src="https://streak-stats.demolab.com?user=buildwithbanerjee&theme=tokyonight&hide_border=true&background=0B1020&ring=A5B4FC&fire=67E8F9&currStreakLabel=A5B4FC" alt="GitHub contribution streak" />
+<img width="88%" src="https://streak-stats.demolab.com?user=buildwithbanerjee&theme=tokyonight&hide_border=true&background=080B18&ring=C4B5FD&fire=67E8F9&currStreakLabel=C4B5FD" alt="GitHub contribution streak" />
 
 <br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=buildwithbanerjee&bg_color=0B1020&color=DCE4F2&line=A5B4FC&point=67E8F9&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=buildwithbanerjee&bg_color=080B18&color=E2E8F0&line=A78BFA&point=67E8F9&area=true&hide_border=true" alt="Contribution activity graph" />
 
 </div>
 
-## How I build
+## 05 / Anime & off-screen lore
 
-- **Start with the problem.** Understand who the software is for and what it needs to solve.
-- **Design for people.** Make interfaces clear, consistent, responsive, and accessible.
-- **Keep the engineering sound.** Prefer modular architecture, readable code, and sensible trade-offs.
-- **Respect real-world constraints.** Consider performance, reliability, maintainability, and device limitations.
-- **Iterate deliberately.** Build, test, learn, and improve instead of adding complexity for its own sake.
+<div align="center">
 
-## A little more
+<img width="82%" src="https://anime-gifs.aaron-lun.workers.dev/random/gif" alt="A randomly selected anime GIF" />
 
-I'm fluent in **English, Hindi, and Bengali**. Outside implementation details, I enjoy exploring the relationship between software and the physical world, learning unfamiliar technologies, and exchanging ideas with other builders.
+<sub>ANIME FRAME // RANDOMLY SERVED BY THE ACCEPTABLE ANIME GIFS API</sub>
 
-## Contact
+</div>
 
-For collaboration, technical discussions, or professional enquiries:
+Yes, I'm an **anime fan**. I especially enjoy wholesome rom-coms, slice-of-life stories, realistic character dynamics, and happy endings. Give me good chemistry, quiet everyday moments, and characters who actually communicate. That's the good stuff.
 
-**Email:** [contact_aniket.banerjee@proton.me](mailto:contact_aniket.banerjee@proton.me)
+I also enjoy exploring storytelling, visual styles, soundtracks, and the little details that make fictional worlds feel lived-in.
 
-**GitHub:** [@buildwithbanerjee](https://github.com/buildwithbanerjee)
+## 06 / Build philosophy
+
+- **Understand first.** Start with the actual problem, not a fashionable framework.
+- **Make it feel right.** Interfaces should be clear, responsive, accessible, and satisfying to use.
+- **Engineer for reality.** Performance, reliability, maintainability, and device constraints matter.
+- **Keep it understandable.** Prefer modular systems and readable code over unnecessary complexity.
+- **Improve through iteration.** Build, test, learn, refine. Repeat.
+
+## 07 / A little human context
+
+🌏 Based in India  
+🗣️ English · Hindi · Bengali  
+🎌 Anime, storytelling, and character-driven worlds  
+🧠 Curious about software, electronics, and how things fit together  
+🛠️ Usually happiest when learning something by building it
+
+## 08 / Establish contact
+
+Have an interesting idea, want to discuss engineering, or just want to talk tech?
+
+<a href="mailto:contact_aniket.banerjee@proton.me">
+  <img src="https://img.shields.io/badge/CONTACT%20ME-EMAIL-7C3AED?style=for-the-badge&logo=protonmail&logoColor=white" alt="Contact by email" />
+</a>
 
 ---
 
 <div align="center">
 
-*Build with intent. Stay curious. Make it useful.*
+### 「 BUILD WITH INTENT. STAY CURIOUS. KEEP LEVELING UP. 」
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:4338CA,100:080B16&height=115&section=footer" alt="Gradient footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:06B6D4,35:4338CA,70:312E81,100:050816&height=150&section=footer&animation=twinkling" alt="Animated neon footer" />
+
+<sub>Thanks for visiting my profile. 次のレベルへ。 ✦</sub>
 
 </div>
