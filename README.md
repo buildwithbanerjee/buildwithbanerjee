@@ -1,6 +1,6 @@
 <!-- GitHub profile README | Aniket Banerjee
      Keep this profile focused on skills, interests, and engineering approach.
-     No project showcase, portfolio, or YouTube links.
+     Keep external links limited to GitHub and email.
 -->
 
 <div align="center">
