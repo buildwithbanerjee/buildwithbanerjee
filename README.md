@@ -33,7 +33,7 @@ I don't want to be boxed into one framework or one platform. I want to build sof
 - 🎨 **Product mindset:** clean interfaces, useful interactions, responsive layouts, and coherent visual identity.
 - 🧩 **Engineering mindset:** modular architecture, performance, reliability, and maintainable code.
 - 🔧 **Wide curiosity:** web, desktop, Android, Linux, game technology, embedded systems, and infrastructure.
-- 🌱 **Always learning:** exploring new tools by turning ideas into working projects.
+- 🌱 **Always learning:** exploring new tools by building, testing, and learning.
 
 ## What I work on
 
@@ -46,32 +46,17 @@ I don't want to be boxed into one framework or one platform. I want to build sof
 | **Embedded & IoT** | Microcontrollers, sensors, electronics, and hardware-software integration |
 | **Game technology** | Minecraft tooling, launchers, server utilities, and systems for game communities |
 
-## Selected projects
+## How I approach building software
 
-A selection of things I'm building, exploring, or have delivered. Project status is labelled so that experiments aren't mistaken for finished products.
+I enjoy taking an idea from its underlying problem through interface design, architecture, implementation, testing, and iteration. I value clear communication, practical trade-offs, thoughtful details, and software that remains understandable as it grows.
 
-### 🚀 Product & software projects
+I'm especially interested in:
 
-| Project | What it is | Status |
-| --- | --- | --- |
-| **[Zyro Client](https://github.com/buildwithaiket/zyro-client)** | A Rust-based Minecraft launcher focused on a streamlined desktop experience. | In development |
-| **Zyro Panel** | A game-server management concept inspired by established game hosting panels. | In development |
-| **[Aeris](https://github.com/buildwithaiket/Aeris)** | An Android-first browser concept with a lightweight foundation and a distinctive, modern interface. | In development |
-| **Sentinel** | An intelligence-fusion project exploring how information from different sources can be brought together. | In development |
-| **UPLY** | A career-platform concept for students and freshers, with job discovery and resume tools. | Concept / development |
-| **Android Utility Launcher** | A lightweight utility and launcher experience designed around practical use on constrained Android devices. | Experiment |
-
-### 🌐 Web work
-
-I also build and deliver websites, landing pages, and frontend experiences for businesses and independent projects.
-
-- **[BuildWithAniket portfolio](https://buildwithaniket.pages.dev/)** — my portfolio and web development work.
-- **[Brisk Technovision](https://brisktechnovision.com/)** — commercial website development.
-- **[Academia Happy Days](https://academiahappydays.com/)** — website design and development.
-- **[Garware Technical Fibres](https://garwarefibres.com/)** — frontend development contribution.
-- **[GameLoot](https://gameloot.in/)** — delivered project.
-
-More work and experiments are available through my [GitHub repositories](https://github.com/buildwithaiket?tab=repositories).
+- **User experience:** intuitive flows, accessible interfaces, responsive layouts, and visual consistency.
+- **Frontend engineering:** component-driven development, state management, and maintainable UI architecture.
+- **Application engineering:** cross-platform development, performance-conscious implementation, and reliable integrations.
+- **Systems & infrastructure:** APIs, databases, deployment pipelines, edge platforms, and Linux environments.
+- **Hardware-software integration:** embedded programming, microcontrollers, sensors, and connected devices.
 
 ## Technology toolbox
 
