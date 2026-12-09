@@ -118,19 +118,48 @@ I like clean architecture, expressive interfaces, practical engineering, and exp
 
 </div>
 
-## 05 / Anime & off-screen lore
+## 05 / Off-duty mode
 
 <div align="center">
 
-<img width="82%" src="https://anime-gifs.aaron-lun.workers.dev/random/gif" alt="A randomly selected anime GIF" />
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="https://media1.tenor.com/m/rvZLRLgnFMAAAAAd/frieren-fern.gif" width="100%" alt="Fern anime reaction GIF" />
+      <br/><sub>THE JUDGEMENTAL STARE</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://media1.tenor.com/m/nmeWhPzpjCUAAAAd/tokyo-ghoul-anime.gif" width="100%" alt="Tokyo Ghoul anime GIF" />
+      <br/><sub>WHEN THE BACKGROUND MUSIC CHANGES</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://media1.tenor.com/m/xKnIUItfmEQAAAAd/konosuba-konosuba-kazuma.gif" width="100%" alt="Kazuma anime GIF" />
+      <br/><sub>PROFESSIONAL BAD DECISION-MAKER</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <img src="https://media1.tenor.com/m/ngprKPB0RmcAAAAd/wang-ling-the-daily-life-of-immortal-king.gif" width="100%" alt="Wang Ling anime GIF" />
+      <br/><sub>LOW ENERGY. UNREASONABLE POWER.</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://media1.tenor.com/m/Wz-5Egzlvc8AAAAd/anime-funny.gif" width="100%" alt="Anime reaction meme GIF" />
+      <br/><sub>MY LAST TWO BRAIN CELLS</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://media1.tenor.com/m/rvZLRLgnFMAAAAAd/frieren-fern.gif" width="100%" alt="Fern reaction GIF" />
+      <br/><sub>ME REVIEWING MY OWN CODE</sub>
+    </td>
+  </tr>
+</table>
 
-<sub>ANIME FRAME // RANDOMLY SERVED BY THE ACCEPTABLE ANIME GIFS API</sub>
+<sub>REACTION CACHE // SERVED BY TENOR</sub>
 
 </div>
 
 Yes, I'm an **anime fan**. I especially enjoy wholesome rom-coms, slice-of-life stories, realistic character dynamics, and happy endings. Give me good chemistry, quiet everyday moments, and characters who actually communicate. That's the good stuff.
 
-I also enjoy exploring storytelling, visual styles, soundtracks, and the little details that make fictional worlds feel lived-in.
+I also enjoy the storytelling, visual styles, soundtracks, ridiculous reaction faces, and the occasional completely unnecessary power level.
 
 ## 06 / Build philosophy
 
